@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# =========================
+# Java
+# =========================
+
+*.class
+*.jar
+*.war
+*.ear
+
+# Build folders
+target/
+build/
+out/
+
+# Gradle
+.gradle/
+
+# IDE files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Temporary files
+*.log
